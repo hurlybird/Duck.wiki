@@ -1,9 +1,7 @@
-![](Duck.png)
-# The Duck Object Library
-
+![](../../Duck.png)
 ## ...Why?
 
-## Runtime
+# Runtime
 
 ### Classes & Objects
 
@@ -13,7 +11,7 @@
 
 ### Properties
 
-## Libary
+# Libary
 
 ### Data Types
 
