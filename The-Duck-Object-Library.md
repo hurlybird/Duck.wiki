@@ -1,4 +1,4 @@
-![](../../Duck.png)
+![](https://github.com/hurlybird/Duck/blob/development/Duck.svg)
 ## ...Why?
 
 # Runtime
