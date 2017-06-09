@@ -1,5 +1,15 @@
 ![](https://github.com/hurlybird/Duck/blob/development/Duck.png)
 
+# Quick Start
+
+[[Building the library]]
+
+[[Initializing the Runtime]]
+
+[[Reference Counting]]
+
+[[Working with Threads]]
+
 # Runtime
 
 ### Classes & Objects
@@ -9,6 +19,8 @@
 ### Message Handlers
 
 ### Properties
+
+### Reflection
 
 # Libary
 
@@ -25,7 +37,8 @@
 ### Everything Else
 
 # Project Goals & Road Map
-1. Better (Any?) documentation
-2. Improved test cases.
-3. Modifications to the library should consider not breaking compatibility, yet prefer fixing inconsistent and unintuitive patterns and always remove anything that is patently unsafe.
-4. Additions to the library should keep the core library size in mind. The goal is something like *libc*, not *Boost*.
+
+* Better (any?) documentation
+* Improved test cases.
+* Modifications to the library should consider not breaking compatibility, yet prefer fixing inconsistent and unintuitive patterns and always remove anything that is patently unsafe.
+* Additions to the library should keep the core library size in mind. The idea is something like *libc*, not *Boost*.
