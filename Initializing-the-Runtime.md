@@ -1,5 +1,3 @@
-![](https://github.com/hurlybird/Duck/blob/development/Duck.png)
-
 You must intialize the Duck runtime before using the library. You should (but aren't absolutely required to) do this from the main thread. Whichever thread calls `DKRuntimeInit()` becomes the "main" thread so far as the library is concerned.
 
 ```C
