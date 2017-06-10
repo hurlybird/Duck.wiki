@@ -95,5 +95,5 @@ These pages are links to the library headers, of which some are better documente
 
 # Third Party
 
-* [ICU4C](http://site.icu-project.org) - Unicode support ([License](https://github.com/hurlybird/Duck/blob/development/ThirdParty/ICU/LICENSE))  
+* [ICU4C](http://site.icu-project.org) - Unicode support ([License](https://github.com/hurlybird/Duck/blob/development/ThirdParty/icu/LICENSE))  
 * [yxml](https://dev.yorhel.nl/yxml) - XML Parsing ([License](https://github.com/hurlybird/Duck/blob/development/ThirdParty/yxml/COPYING))
