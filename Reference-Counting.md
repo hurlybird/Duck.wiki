@@ -80,7 +80,7 @@ void foo( void )
     DKRelease( string );
 
     // Future attempts to resolve the weak reference return NULL
-    DKStringRef anotherStrongRef = DKResolveWeak( weakRef );
+    DKStringRef thisIsNull = DKResolveWeak( weakRef );
     
     // Finally, release the weak reference once we're done with it
     DKRelease( weakRef );
