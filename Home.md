@@ -21,6 +21,8 @@ those is inconvenient.
 
 # Libary
 
+These pages are links to the library headers, of which some are better documented than others. Eventually the headers may be supplemented by external documentation, but for now it's just a good place to get a grasp on where things are.
+
 ### Data Types
 
 [DKData](https://github.com/hurlybird/Duck/blob/development/Source/DKData.h) |
