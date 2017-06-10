@@ -1,6 +1,10 @@
 Objects in Duck are allocated and initialized just like they are in Objective-C, but since the C syntax is clunkier, Duck code typically uses macros to make things easier to read.
 
 ```C
+#include <Duck/Duck.h>
+
+void foo( void )
+{
     // The DKNew() macro allocates and initializes an object...
     DKObjectRef object1 = DKNew( SomeClass() );
 
@@ -12,11 +16,16 @@ Objects in Duck are allocated and initialized just like they are in Objective-C,
 
     // ...and its customary to provide macros to make these prettier
     DKStringRef string2 = DKNewStringWithCString( "Look Jane. See Spot." );
+}
 ```
 
 Reference counting works almost exactly like pre-ARC reference counting in Objective-C. You retain objects with `DKRetain`, release them with `DKRelease` and add them to the current autorelease pool with `DKAutorelease`.
 
 ```C
+#include <Duck/Duck.h>
+
+void foo( void )
+{
     // Allocate and intialize a new string -- the reference count starts at 1
     DKStringRef string = DKNewStringWithCString( "See Spot run." );
 
@@ -29,22 +38,32 @@ Reference counting works almost exactly like pre-ARC reference counting in Objec
     // Add the string to the autorelease pool -- the reference count remains 1
     // until the autorelease pool is drained
     DKAutorelease( string );
+}
 ```
 
 Similar to Apple's Objective-C conventions, functions and macros that begin with `DKAlloc`, `DKNew` or `DKCopy` return an object that must be released by the caller. All other functions return objects that, unless retained by the caller, are valid only until the current autorelease pool is drained.
 
 ```C
+#include <Duck/Duck.h>
+
+void foo( void )
+{
     // string1 has a reference count of 1 and must be released
     DKStringRef string1 = DKNewStringWithCString( "Run, Spot! Run!" );
 
     // string2 also has a reference count of 1, but must be retained if we
     // want to keep it around for later use
     DKStringRef string2 = DKStringWithCString( "Jane sees Spot run." );
+}
 ```
 
 The Duck library also provides zeroing weak references to help break retain cycles.
 
 ```C
+#include <Duck/Duck.h>
+
+void foo( void )
+{
     // Allocate a new object -- the reference count is 1
     DKStringRef string = DKNewStringWithCString( "Way to go, Jane." );
 
@@ -65,4 +84,5 @@ The Duck library also provides zeroing weak references to help break retain cycl
     
     // Finally, release the weak reference once we're done with it
     DKRelease( weakRef );
+}
 ```
