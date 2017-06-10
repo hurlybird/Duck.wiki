@@ -25,3 +25,5 @@ Improved hash table performance. The current implementation uses quadratic probi
 More unicode support. DKString currently supports enough UTF-8 for basic text manipulation, but more powerful string comparison and locale support would be nice. The main question is how much of the ICU package to include before it makes sense to just link against the whole library.
 
 Regular expression support is certainly a nice-to-have. It'd likely be implemented as DKString wrappers around the ICU regex library.
+
+The dynamic selector cache currently uses a naive round-robin approach for assigning cache lines to selectors. It should really gather cache miss statistics and adjust cache lines over time. Implementing this needs to wait until there are some better real-world test cases lest the attempt actually degrade performance.
