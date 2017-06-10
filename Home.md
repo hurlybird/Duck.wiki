@@ -3,6 +3,10 @@
 The Duck Object Library is an object system and library for "duck-typed" programming in C. It takes many cues from Objective-C, CoreFoundation and COM, yet is small and readable enough to be easily ported to platforms where using
 those is inconvenient.
 
+The Duck source is distributed under the [MIT License](https://github.com/hurlybird/Duck/blob/development/LICENSE). The packages
+under the 'ThirdParty' directory are distributed according to their respective
+licenses, but are similarly unrestrictive.
+
 [[Project Goals and Roadmap]]
 
 # Quick Start
