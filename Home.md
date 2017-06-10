@@ -9,7 +9,7 @@ those is inconvenient.
 
 [[Building the library]]  
 [[Initializing the Runtime]]  
-[[Reference Counting]]
+[[Object Life Cycle]]
 
 # Runtime
 
