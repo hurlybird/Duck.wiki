@@ -1,3 +1,5 @@
+## Allocating Objects
+
 Objects in Duck are allocated and initialized just like they are in Objective-C, but since the C syntax is clunkier, Duck code typically uses macros to make things easier to read.
 
 ```C
@@ -18,6 +20,8 @@ void foo( void )
     DKStringRef string2 = DKNewStringWithCString( "Look Jane. See Spot." );
 }
 ```
+
+## Reference Counting
 
 Reference counting works almost exactly like pre-ARC reference counting in Objective-C. You retain objects with `DKRetain`, release them with `DKRelease` and add them to the current autorelease pool with `DKAutorelease`.
 
@@ -41,6 +45,8 @@ void foo( void )
 }
 ```
 
+## Naming Conventions
+
 Similar to Apple's Objective-C conventions, functions and macros that begin with `DKAlloc`, `DKNew` or `DKCopy` return an object that must be released by the caller. All other functions return objects that, unless retained by the caller, are valid only until the current autorelease pool is drained.
 
 ```C
@@ -56,6 +62,8 @@ void foo( void )
     DKStringRef string2 = DKStringWithCString( "Jane sees Spot run." );
 }
 ```
+
+## Zeroing Weak References
 
 The Duck library also provides zeroing weak references to help break retain cycles.
 
@@ -84,5 +92,32 @@ void foo( void )
     
     // Finally, release the weak reference once we're done with it
     DKRelease( weakRef );
+}
+```
+
+## Autorelease Pools
+
+In Objective-C the autorelease pool is typically managed by the run loop; the Duck runtime is a bit more manual. In most cases you should just periodically call `DKDrainAutoreleasePool` to release everything currently marked for autorelease. You can also use `DKPushAutoreleasePool` and `DKPopAutoreleasePool` to modify the scope of the current autorelease pool.
+
+```C
+#include <Duck/Duck.h>
+
+int main( int argc, const char * argv[] )
+{
+    DKRuntimeInit( 0 );
+
+    while( 1 )
+    {
+        DKPushAutoreleasePool();
+
+        // Do stuff here...
+
+        DKPopAutoreleasePool();
+    }
+
+    // Release any leftovers
+    DKDrainAutoreleasePool();
+
+    return 0;
 }
 ```
