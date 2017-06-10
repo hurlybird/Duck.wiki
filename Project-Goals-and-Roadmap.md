@@ -8,30 +8,20 @@ Were Objective-C runtime and Apple's Foundation libraries widely available on mo
 
 # Development Goals
 
-1. *Small.* The object runtime and library must be suitable for platforms with relatively tight resource constraints. The idea is something like *libc*, not *Boost*.
+1. *Small.* The code needs to be easy to understand and maintain. It also must must be suitable for platforms with (relatively) limited resources. The idea is something like *libc*, not *Boost*.
 2. *Portable.* The code needs to be in plain C with minimal dependencies. Porting to a new platform should take a weekend, not a month.
 3. *Fast-ish.* Performance is important--up to a point. Readability and portability take precedence. Performance-critical code can always be written in plain C.
 
 # Ideas For Future Development
 
-Networking and HTTP utilities would be nice, but an argument could be made that you
-should really use system provided ones for security. Something like NSURL would be a
-good first step.
+Networking and HTTP utilities would be nice, but an argument could be made that you should really use system provided ones for security. Something like NSURL would be a good first step.
 
-A proper time/date class, or formatting functions that work with DKNumber. Heck,
-improved (or any) locale support would be good.
+A proper time/date class, or formatting functions that work with DKNumber. Heck, improved (or any) locale support would be good.
 
-A string syntax for predicates similar to NSPredicate. The main question is whether
-to use a prefix notation (easy implementation) or infix notation (more readable).
+A string syntax for predicates similar to NSPredicate. The main question is whether to use a prefix notation (easy implementation) or infix notation (more readable).
 
-Improved hash table performance. The current implementation uses quadratic hashing,
-which is reasonably fast, but wastes memory (load must be < 0.5), and is only about
-half the speed of NSDictionary.
+Improved hash table performance. The current implementation uses quadratic probing, which is reasonably fast, but wastes memory (load must be < 0.5), and is only about half the speed of NSDictionary.
 
-More unicode support. DKString currently supports enough UTF-8 for basic string
-functions, but more powerful string comparison and locale support would be nice.
-The main question is how much of the ICU package to include before it makes
-sense to just link against the whole library.
+More unicode support. DKString currently supports enough UTF-8 for basic text manipulation, but more powerful string comparison and locale support would be nice. The main question is how much of the ICU package to include before it makes sense to just link against the whole library.
 
-Regular expression support is certainly a nice-to-have. It'd likely be implemented
-as DKString wrappers around the ICU regex library.
+Regular expression support is certainly a nice-to-have. It'd likely be implemented as DKString wrappers around the ICU regex library.
