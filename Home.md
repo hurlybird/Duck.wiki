@@ -1,4 +1,4 @@
-![](https://github.com/hurlybird/Duck/blob/development/Duck.png)
+![](https://github.com/hurlybird/Duck/blob/development/DuckLogo.png)
 
 # Quick Start
 
