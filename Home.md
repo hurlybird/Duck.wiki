@@ -92,3 +92,8 @@ These pages are links to the library headers, of which some are better documente
 [DKGenericArray](https://github.com/hurlybird/Duck/blob/development/Source/DKGenericArray.h) |
 [DKGenericHashTable](https://github.com/hurlybird/Duck/blob/development/Source/DKGenericHashTable.h) |
 [DKNodePool](https://github.com/hurlybird/Duck/blob/development/Source/DKNodePool.h)
+
+# Third Party
+
+* [ICU4C](http://site.icu-project.org) - Unicode support ([License](https://github.com/hurlybird/Duck/blob/development/ThirdParty/ICU/LICENSE))  
+* [yxml](https://dev.yorhel.nl/yxml) - XML Parsing ([License](https://github.com/hurlybird/Duck/blob/development/ThirdParty/yxml/COPYING))
