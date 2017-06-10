@@ -14,8 +14,7 @@ those is inconvenient.
 # Runtime
 
 [[Classes & Objects]]  
-[[Interfaces]]  
-[[Message Handlers]]  
+[[Interfaces & Message Handlers]]  
 [[Properties]]  
 [[Reflection]]
 
