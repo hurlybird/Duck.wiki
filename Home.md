@@ -15,7 +15,7 @@ those is inconvenient.
 
 [[Classes & Objects]]  
 [[Interfaces]]  
-[[Message Handlers]] 
+[[Message Handlers]]  
 [[Properties]]  
 [[Reflection]]
 
