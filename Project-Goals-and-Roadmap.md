@@ -1,6 +1,6 @@
 ## Why does this even exist?
 
-The Duck Object Library started when I considered porting my game engine from MacOS/iOS to  Android, Linux and game consoles. Now I've built other engines in C and C++, but each time involved building a lot of boilerplate code to handle reference counting, message passing, unicode strings and whatnot--all stuff provided by Objective-C out-of-the-box. I considered some other object systems, but most were proprietary or GPL, and nothing really provided the generic programming or object library I wanted.
+The Duck Object Library started when I considered porting my game engine from MacOS/iOS to  Android, Linux and game consoles. I've built other engines in C and C++, but each time involved writing a lot of boilerplate code to handle reference counting, message passing, unicode strings and whatnot--all stuff provided by Objective-C out-of-the-box. I considered some other object systems, but most were proprietary or GPL, and none really provided the generic programming or object library I wanted.
 
 So I wrote my own.
 
@@ -8,9 +8,9 @@ Were Objective-C runtime and Apple's Foundation libraries widely available on mo
 
 ## Development Goals
 
-1. *Small.* The code needs to be easy to understand and maintain. It also must must be suitable for platforms with (relatively) limited resources. The idea is something like *libc*, not *Boost*.
-2. *Portable.* The code needs to be in plain C with minimal dependencies. Porting to a new platform should take a weekend, not a month.
-3. *Fast-ish.* Performance is important--up to a point. Readability and portability take precedence. Performance-critical code can always be written in plain C.
+1. **Small.** The code needs to be easy to understand and maintain. It also must must be suitable for platforms with (relatively) limited resources. The idea is something like *libc*, not *Boost*.
+2. **Portable.** The code needs to be in plain C with minimal dependencies. Porting to a new platform should take a weekend, not a month.
+3. **Fast-ish.** Performance is important--up to a point. Readability and portability take precedence. Performance-critical code can always be written in plain C.
 
 ## Wish List
 
