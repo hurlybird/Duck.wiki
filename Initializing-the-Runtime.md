@@ -32,6 +32,6 @@ int main( int argc, const char * argv[] )
     DKRuntimeInit( DKRuntimeOptionEnableZombieObjects );
 ```
 
-##(Optional)
+## (Optional)
 
 Classes and Selectors are added to the reflection tables the first time they're accessed. If you have code that relies on `DKClassFromString()` or `DKSelectorFromString()` you may want to make sure the relevant classes are touched during initialization to populate those tables.
