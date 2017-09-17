@@ -21,6 +21,8 @@ int main( int argc, const char * argv[] )
     // ...
 ```
 
+### Zombie Objects
+
 To help debug reference counting you can also enable zombie objects. When enabled, a deallocated object is turned into a zombie object instead of being freed. Any calls to the zombie's interfaces or message handlers will produce an error.
 
 ```C
