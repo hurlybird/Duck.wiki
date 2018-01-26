@@ -17,8 +17,8 @@ licenses, but are similarly unrestrictive.
 
 # Runtime
 
-[[Classes & Objects]]  
-[[Interfaces & Message Handlers]]  
+[[Classes and Objects]]  
+[[Interfaces and Message Handlers]]  
 [[Properties]]  
 [[Reflection]]
 
